@@ -3,6 +3,8 @@ const prompt = promptSync({ sigint: true });
 
 // ==============================================================================
 // FUNÇÕES DE MENU
+//Essas funções servem para ficar exibindo o texto na tela sem precisar digitar 
+// duas vezes cada uma delas.
 // ==============================================================================
 function cabecalho() {
     console.clear();
@@ -64,6 +66,7 @@ function caldas() {
 
 // ==============================================================================
 // FUNÇÃO DE PAGAMENTO
+// Essa função exibe a forma de pagamento escolhida, caso seja em dinheiro, exibe o troco
 // ==============================================================================
 function pagamento(valorTotal) {
     console.log("====================================")
@@ -109,7 +112,7 @@ let clientes = [
 ];
 
 let sair = false;
-while (!sair) {
+while (!sair) { //enquanto sair for false o laço seguirá repetindo
     cabecalho();
     menuPrincipal();
     let opcao = prompt("Digite o número da sua opção: ");
@@ -127,7 +130,7 @@ while (!sair) {
                 }
             }
 
-            if (clienteEncontrado) {
+            if (clienteEncontrado) { //se clienteEncontrado não é mais null
                 console.log(`\nBem-vindo(a) de volta, ${clienteEncontrado[1]}!`);
                 prompt("Pressione Enter para montar seu sorvete...");
 
@@ -161,7 +164,7 @@ while (!sair) {
                 console.log(`Calda: ${pedido[3]}`);
                 console.log(`Total a pagar: R$ ${total.toFixed(2)}`);
 
-                pagamento(total); // 🔥 chama a função de pagamento
+                pagamento(total); // chama a função de pagamento
             } else {
                 console.log("\nCPF não encontrado.");
             }
