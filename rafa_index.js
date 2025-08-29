@@ -1,3 +1,10 @@
+//Equipe 01:
+//          Americo Alves
+//          Ana Luiza
+//          Rafaella Guedes
+//          Robson Valentim
+//          Suzane Moura
+
 import promptSync from "prompt-sync";
 const prompt = promptSync({ sigint: true });
 
